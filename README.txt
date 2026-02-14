@@ -1,7 +1,7 @@
 # CPU-Optimized Neural Network Training Benchmark
 
 ## Overview
-This project benchmarks and optimizes the training performance of a convolutional neural network on the MNIST dataset using PyTorch on CPU.
+This project measures and improves how efficiently a convolutional neural network is trained on the MNIST dataset using PyTorch on a CPU.
 
 The goal is to analyze how batch size and data loading parallelism impact training speed and resource usage.
 
@@ -10,3 +10,4 @@ Through command line, open the directory of the folder. Then, type in the follow
 pip install -r requirements.txt
 python train.py
 python benchmark.py
+
